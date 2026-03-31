@@ -54,7 +54,6 @@ Healthcare-Transcription-Analysis/
 
 
 
-
 ## 📊 Key Insights
 
 * **Surgery dominates the dataset (~26%)**, indicating a higher volume of documentation in this specialty
@@ -109,7 +108,6 @@ dashboard/healthcare_dashboard.pbix
 
 
 2. Interact with filters and visuals
-
 
 
 ## 📌 Future Improvements
